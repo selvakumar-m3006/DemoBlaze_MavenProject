@@ -11,6 +11,6 @@ public class demoBlazeTestRunner extends BaseClass{
 		PageObjectManager.getPageObjectManager().getSearchProductManager().getSearchProduct();
 		PageObjectManager.getPageObjectManager().getAddProductToCartManager().getAddProductToCart();
 		PageObjectManager.getPageObjectManager().getPurchaseProductAndLogoutManager().getPurchaseProductAndLogout();
-		System.out.println("SUCCESS");
+		System.out.println("PASS : Executed successfully");
 		}
 }
